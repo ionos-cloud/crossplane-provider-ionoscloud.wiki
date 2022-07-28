@@ -2,7 +2,7 @@ This page is meant to provide a guideline for developing the **IONOS Cloud Cross
 
 _New proposals are always welcomed in order to improve the Crossplane Provider!_
 
-# Integration of a a new service
+# Integration of a new service
 
 ## Step 1 - Define API
 
@@ -85,3 +85,13 @@ In order to release a new version of Crossplane Provider, a new tag will be crea
 - [ ] after the CD workflow is successfully done, create a new release from the new tag, adding the corresponding release notes
 
 Done with the release of a new version of Crossplane Provider for IONOS Cloud. 🎉
+
+# Using submodules
+
+In order to import the submodule used for make targets, use:
+
+```bash
+make submodules
+```
+
+And it will be integrated according with the definition from `.gitmodules` file.
