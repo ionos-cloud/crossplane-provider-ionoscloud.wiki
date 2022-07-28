@@ -99,6 +99,7 @@ And it will be integrated according with the definition from `.gitmodules` file.
 
 # General Recommendations
 
+- [ ] "format" go imports aligned with best practices, using `goimports -l -w` before merging (you can use `sudo apt install golang-golang-x-tools` for installation of the tool)
 - [ ] use `feat/fix/doc/test` as prefix for new commits and for names in PRs - this helps keeping a clean history of the commits and on the updates when releasing a new version of the tool;
 - [ ] for PRs, use `squash and merge` option - this helps keeping a clean history of the commits;
 - [ ] for PRs, try to make a PR for a change, not adding multiple changes to the same PR - this helps keeping a transparent history of the updates to the users and other developers as well;
