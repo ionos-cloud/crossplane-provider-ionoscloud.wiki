@@ -80,7 +80,7 @@ Done with the integration of a new service into Crossplane Provider for IONOS Cl
 In order to release a new version of Crossplane Provider, a new tag will be created.
 - [ ] from the terminal, make sure you have the `master` branch up to date. Use `git pull`
 - [ ] _note_: it is recommended to update the `docs/CHANGELOG.md` file with the new version and merge it (optional step if the documentation is already updated)
-- [ ] it is recommended to use the following commit message when updating `docs/changelog.md` file: "doc: update version MAJOR.MINOR.PATCH" to be able to track the commit history and see when the release was created and what has been changed since
+- [ ] it is recommended to use the following commit message when updating `docs/CHANGELOG.md` file: "doc: update version MAJOR.MINOR.PATCH" to be able to track the commit history and see when the release was created and what has been changed since
 - [ ] from the terminal, create a new tag using `git tag` command. (e.g.: `git tag -a "vMAJOR.MINOR.PATCH" -m "Crossplane Provider IONOS Cloud version MAJOR.MINOR.PATCH"`
 - [ ] push the new tag and a CD workflow will be triggered - will result in new docker images of crossplane-provider-ionoscloud [here](https://github.com/orgs/ionos-cloud/packages?repo_name=crossplane-provider-ionoscloud)
 - [ ] after the CD workflow is successfully done, create a new release from the new tag, adding the corresponding release notes
