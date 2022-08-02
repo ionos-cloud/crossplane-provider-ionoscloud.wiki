@@ -97,6 +97,16 @@ make submodules
 
 And it will be integrated according with the definition from `.gitmodules` file.
 
+# Tests
+
+Crossplane Provider for IONOS Cloud has **e2e integration tests,** which **create resources** on IONOS Cloud. The tests create an k8s cluster, install crossplane and crossplane provider ionoscloud and CRs resources. Crossplane Provider will create resources on IONOS Cloud accordingly with the specification files.
+
+The tests can be run _per service_, by setting specific env variables. By default, in the CI for every PR, commit on master, only compute tests will run. All the tests are performed during daily workflow, which runs in every working day of the week. After the tests for a service are performed, the resources created are cleaned up, and afterwards, the next service is considered.
+
+## Test account
+
+The test account used for crossplane provider tests is **`ionosctl-v5@cloud.ionos.com`** (despite its name, this test account is used only for crossplane provider testing). 
+
 # General Recommendations
 
 - [ ] "format" go imports aligned with best practices, using `goimports -l -w` before merging (you can use `sudo apt install golang-golang-x-tools` for installation of the tool)
