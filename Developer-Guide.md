@@ -28,6 +28,9 @@ A resource can be referenced in the Crossplane Provider IONOS Cloud, in order to
 - [ ] _note_: a resource from another group can be referenced. Use `github.com/ionos-cloud/crossplane-provider-ionoscloud/apis/<group-name>` in the comments.
 
 ### Generate CRDs
+If you install crossplane for the first time:
+- [ ] `make submodules` in order to update the common build scripts.
+
 After defining the resources for the new service, you can generate the resources.
 - [ ] into the `apis/apis.go` file, add to schema the new type of resource defined in the previous steps
 - [ ] `make generate` in order to generate files like `.deepcopy.go` and `package/crds/` where the new resources are defined
