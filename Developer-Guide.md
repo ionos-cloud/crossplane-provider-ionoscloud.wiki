@@ -29,7 +29,7 @@ A resource can be referenced in the Crossplane Provider IONOS Cloud, in order to
 
 ### Generate CRDs
 If you install crossplane for the first time:
-- [ ] `make submodules` in order to update the common build scripts.
+- [ ] `make submodules` in order to import/update the common build scripts.
 
 After defining the resources for the new service, you can generate the resources.
 - [ ] into the `apis/apis.go` file, add to schema the new type of resource defined in the previous steps
