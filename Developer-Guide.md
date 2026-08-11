@@ -85,7 +85,9 @@ In order to release a new version of Crossplane Provider, a new tag will be crea
 - [ ] _note_: it is recommended to update the `docs/CHANGELOG.md` file with the new version and merge it (optional step if the documentation is already updated)
 - [ ] it is recommended to use the following commit message when updating `docs/CHANGELOG.md` file: "doc: update version MAJOR.MINOR.PATCH" to be able to track the commit history and see when the release was created and what has been changed since
 - [ ] from the terminal, create a new tag using `git tag` command. (e.g.: `git tag -a "vMAJOR.MINOR.PATCH" -m "Crossplane Provider IONOS Cloud version MAJOR.MINOR.PATCH"`
-- [ ] push the new tag and a CD workflow will be triggered - will result in new docker images of crossplane-provider-ionoscloud [here](https://github.com/orgs/ionos-cloud/packages?repo_name=crossplane-provider-ionoscloud)
+- [ ] push the new tag: `git push origin vMAJOR.MINOR.PATCH`
+- [ ] start the CD workflow against the new tag: `gh workflow run cd.yml --ref vMAJOR.MINOR.PATCH` (or, in the GitHub UI, _Actions_ > _CD_ > _Run workflow_, selecting the tag). This will result in new docker images of crossplane-provider-ionoscloud [here](https://github.com/orgs/ionos-cloud/packages?repo_name=crossplane-provider-ionoscloud)
+- [ ] _note_: CD is dispatch-only since [#375](https://github.com/ionos-cloud/crossplane-provider-ionoscloud/pull/375) - pushing the tag by itself does **not** start it. The optional `skip-checks` input skips the e2e tests and the trivy/govulncheck scans; leave it unchecked for a normal release
 - [ ] after the CD workflow is successfully done, create a new release from the new tag, adding the corresponding release notes
 
 Done with the release of a new version of Crossplane Provider for IONOS Cloud. 🎉
